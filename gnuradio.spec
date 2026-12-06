@@ -135,7 +135,8 @@ BuildRequires:	python%{pyver}dist(pyzmq)
 BuildRequires:	python%{pyver}dist(scipy)
 BuildRequires:	python%{pyver}dist(six)
 BuildRequires:	python%{pyver}dist(sphinx)
-BuildRequires:	python%{pyver}dist(thrift) >= 0.25.0
+# python3dist records 0.25.0 as 0.25, and rpm treats 0.25 as older than 0.25.0.
+BuildRequires:	python%{pyver}dist(thrift) >= 0.25
 BuildRequires:	qt5-qtbase-devel
 BuildRequires:	swig
 BuildRequires:	texlive
