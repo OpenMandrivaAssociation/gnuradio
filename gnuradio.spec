@@ -59,7 +59,7 @@
 
 Name:		gnuradio
 Version:	3.10.12.0
-Release:	9
+Release:	10
 Summary:	Software defined radio framework
 Group:		Communications/Radio
 License:	GPLv3+
@@ -110,7 +110,8 @@ BuildRequires:	pkgconfig(Qt5Qwt6)
 BuildRequires:	pkgconfig(sdl)
 BuildRequires:	pkgconfig(sndfile)
 BuildRequires:	pkgconfig(spdlog)
-BuildRequires:	pkgconfig(thrift) >= 0.13
+# 0.25.0 renames the SONAME to libthrift-0.25.0.so.
+BuildRequires:	pkgconfig(thrift) >= 0.25.0
 BuildRequires:	pkgconfig(uhd) >= 4.8.0
 BuildRequires:	pkgconfig(volk) >= 3.2
 BuildRequires:	cmake(pybind11)
@@ -134,7 +135,7 @@ BuildRequires:	python%{pyver}dist(pyzmq)
 BuildRequires:	python%{pyver}dist(scipy)
 BuildRequires:	python%{pyver}dist(six)
 BuildRequires:	python%{pyver}dist(sphinx)
-BuildRequires:	python%{pyver}dist(thrift)
+BuildRequires:	python%{pyver}dist(thrift) >= 0.25.0
 BuildRequires:	qt5-qtbase-devel
 BuildRequires:	swig
 BuildRequires:	texlive
