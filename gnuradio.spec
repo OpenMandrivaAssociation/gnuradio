@@ -59,7 +59,7 @@
 
 Name:		gnuradio
 Version:	3.10.12.0
-Release:	11
+Release:	12
 Summary:	Software defined radio framework
 Group:		Communications/Radio
 License:	GPLv3+
